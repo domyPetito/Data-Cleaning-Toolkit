@@ -1,0 +1,4 @@
+﻿id,full_name,country,tags,contacts.email,contacts.phone
+101,Mario Rossi,Italy,"['premium', 'active']",mario@rossi.it,+39 333 123456
+102,გიორგი ბერიძე,Georgia,['standard'],giorgi@beridze.ge,+995 599 123456
+103,田中 太郎,Japan,[],tanaka@taro.jp,N/A

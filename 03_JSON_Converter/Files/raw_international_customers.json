@@ -1,0 +1,37 @@
+[
+    {
+        "id": 101,
+        "full_name": "Mario Rossi",
+        "country": "Italy",
+        "contacts": {
+            "email": "mario@rossi.it",
+            "phone": "+39 333 123456"
+        },
+        "tags": [
+            "premium",
+            "active"
+        ]
+    },
+    {
+        "id": 102,
+        "full_name": "გიორგი ბერიძე",
+        "country": "Georgia",
+        "contacts": {
+            "email": "giorgi@beridze.ge",
+            "phone": "+995 599 123456"
+        },
+        "tags": [
+            "standard"
+        ]
+    },
+    {
+        "id": 103,
+        "full_name": "田中 太郎",
+        "country": "Japan",
+        "contacts": {
+            "email": "tanaka@taro.jp",
+            "phone": null
+        },
+        "tags": []
+    }
+]
